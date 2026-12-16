@@ -1,0 +1,12 @@
+====== SYSTEM DIAGNOSTICS REPORT ======
+=====================================
+Date: 2026-12-15 17:14:40.708888
+
+Computer: DESKTOP-9JB0HHP
+Operating System: Windows
+OS Version: 10.0.26200
+Processor: Intel64 Family 6 Model 140 Stepping 1, GenuineIntel
+CPU Cores: 8
+RAM Total (GB): 15.69
+RAM Usage (%): 75.7
+Disk Usage (%): 87.9

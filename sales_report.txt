@@ -1,0 +1,10 @@
+
+SALES ANALYSIS REPORT
+Generated: 2026-12-16 11:51:10.440078
+
+Total products: 7
+Total units: 77
+Total Revenue: 945500
+Average Revenue: 135071.43
+
+Top product: Laptop
